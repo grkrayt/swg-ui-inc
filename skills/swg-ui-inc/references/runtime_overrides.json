@@ -1,0 +1,55 @@
+{
+  "_comment": "Properties the PUBLIC client overwrites at runtime, per mediator lookup ('Class:lookup'). 'props' apply to the looked-up element itself, 'children_props' to its direct children. Editing these in the .inc has no visible effect (or only until the first update). validate.py warns when an edit touches them.",
+
+  "SwgCuiHudWindowManagerSpace:ShipReticle": {"props": ["Location", "PackLocation"], "why": "SwgCuiShipReticle re-centres the page on the screen centre every frame (SetLocation(center, true)). Move its children instead."},
+  "SwgCuiHudWindowManagerSpace:RadarPage": {"props": ["Location", "Size"], "why": "Movable/resizable window: the player's saved position and size win (setSettingsAutoSizeLocation), so a change only shows without saved settings or after a UI reset. A saved size is still clamped: set MinimumSize = MaximumSize = Size to enforce a new one."},
+  "SwgCuiHudWindowManagerSpace:TargetsPage": {"props": ["Location", "Size"], "why": "Movable window: saved player settings win."},
+  "SwgCuiHudWindowManagerSpace:AllTargets": {"props": ["Location"], "why": "SwgCuiAllTargets::update centres the whole page on the screen centre every frame."},
+
+  "SwgCuiShipReticle:Reticles": {"children_props": ["Visible"], "why": "Exactly one child image (the Options reticle index) is made visible."},
+  "CuiArcGuage:ArcTick": {"props": ["ArcBegin", "ArcEnd", "Visible"], "why": "Rewritten every update to a 0.015-turn sliver at the tick position."},
+  "CuiArcGuage:ArcGaugeOverdrive": {"props": ["ArcBegin", "ArcEnd", "Visible"], "why": "Arc set from the gauge's ArcEnd back to ArcBegin; visible only above max."},
+  "CuiArcGuage:Text": {"props": ["LocalText", "Text"], "why": "Set to the gauge value every update."},
+  "SwgCuiShipReticle:BoosterGauge": {"props": ["Visible"], "why": "Hidden when no booster is installed."},
+
+  "SwgCuiSpaceRadar:RadarTypes": {"children_props": ["Visible"], "why": "All radar pages hidden, then the selected one shown."},
+  "SwgCuiSpaceRadar:stations": {"props": ["Visible"], "children_props": ["Visible"], "why": "Page shown, all children hidden, then one station icon shown."},
+  "SwgCuiSpaceRadar:RangeIndicator": {"props": ["LocalText", "Text"], "why": "Set to the radar range."},
+  "SwgCuiSpaceRadar:textLong": {"props": ["LocalText", "Text"], "why": "Set to ship x."},
+  "SwgCuiSpaceRadar:textHeight": {"props": ["LocalText", "Text"], "why": "Set to ship y."},
+  "SwgCuiSpaceRadar:textLat": {"props": ["LocalText", "Text"], "why": "Set to ship z."},
+  "SwgCuiSpaceRadar:iconImage": {"props": ["Visible"], "why": "Hidden; duplicated for the minimised icon."},
+
+  "SwgCuiSpaceRadarSpherical:square": {"props": ["Size", "Location", "PackLocation", "PackSize"], "why": "Forced to a centred square of min(parent w,h) on every resize."},
+  "SwgCuiSpaceRadarSpherical2:square": {"props": ["Size", "Location", "PackLocation", "PackSize"], "why": "Forced to a centred square of min(parent w,h) on every resize."},
+  "SwgCuiSpaceRadarSpherical:blipDefault": {"props": ["Location", "Size", "Visible", "Color", "Opacity"], "why": "Template: never drawn as itself. The BlipPane draws its Style/SourceRect image at computed positions and sizes, coloured by threat type. Only the image (Style/SourceResource/SourceRect) and BackgroundTint matter."},
+  "SwgCuiSpaceRadarSpherical:blipStructure": {"props": ["Location", "Size", "Visible", "Color", "Opacity"], "why": "Template (see blipDefault)."},
+  "SwgCuiSpaceRadarSpherical:blipCorpse": {"props": ["Location", "Size", "Visible", "Color", "Opacity"], "why": "Template (see blipDefault)."},
+  "SwgCuiSpaceRadarSpherical:blipGroup": {"props": ["Location", "Size", "Visible", "Color", "Opacity"], "why": "Template (see blipDefault)."},
+  "SwgCuiSpaceRadarSpherical:blipBracket": {"props": ["Location", "Size", "Visible", "Color", "Opacity"], "why": "Template (see blipDefault)."},
+  "SwgCuiSpaceRadarSpherical:blipWaypoint": {"props": ["Location", "Size", "Visible", "Color", "Opacity"], "why": "Template (see blipDefault)."},
+  "SwgCuiSpaceRadarSpherical2:blipDefault": {"props": ["Location", "Size", "Visible", "Color", "Opacity"], "why": "Template (see radarSpherical blipDefault)."},
+  "SwgCuiSpaceRadarSpherical2:blipStructure": {"props": ["Location", "Size", "Visible", "Color", "Opacity"], "why": "Template."},
+
+  "SwgCuiAllTargets:sampleArrow": {"props": ["Visible", "Location", "Rotation", "Color", "Size"], "why": "Hidden template, duplicated for arrows: centred, squared to its height (x1.5 for combat), tinted with target colours, rotated toward the target."},
+  "SwgCuiAllTargets:sampleReticle": {"props": ["Visible", "Location", "Color"], "why": "Hidden template, duplicated as lookAt (green) / combat (red) brackets."},
+  "SwgCuiAllTargets:sampleWaypointArrow": {"props": ["Visible", "Location", "Rotation", "MaximumSize"], "why": "Hidden template, duplicated per waypoint; MaximumSize forced to arrowCombat size + 8."},
+  "SwgCuiAllTargets:sampleStatus": {"props": ["Visible", "Location"], "why": "Hidden template duplicated per target."},
+  "SwgCuiAllTargetsSpace:DamageDirectionArrow": {"props": ["Visible", "Location", "Rotation"], "why": "Hidden template, one centred, rotated copy per attacker."},
+  "SwgCuiAllTargetsSpace:targetLeadIndicator": {"props": ["Location", "Visible"], "why": "Placed at the projected lead point every frame."},
+  "SwgCuiAllTargetsSpace:targetLeadIndicatorOutOfRange": {"props": ["Location", "Visible"], "why": "Placed at the projected lead point every frame."},
+  "SwgCuiAllTargetsSpace:waypointIndicator": {"props": ["Location", "Visible", "Color"], "why": "Hidden template duplicated per waypoint, tinted with the waypoint colour."},
+  "SwgCuiAllTargetsSpace:virtualJoystick": {"props": ["Visible", "Location", "Opacity"], "why": "Duplicated into a fading trail."},
+
+  "SwgCuiHudSpace:DamagePage": {"props": ["Visible"], "why": "Hidden; duplicated as the full-screen hit flash."},
+  "SwgCuiHudSpace:missileLockOnYou": {"props": ["Visible"], "why": "Shown only while a missile is locked on you."},
+
+  "SwgCuiStatusSpace:targetName": {"props": ["LocalText", "Text"], "why": "Target name."},
+  "SwgCuiStatusSpace:targetType": {"props": ["LocalText", "Text"], "why": "Target ship type."},
+  "SwgCuiStatusSpace:targetDifficulty": {"props": ["LocalText", "Text"], "why": "Tier text."},
+  "SwgCuiStatusSpace:shieldPercent": {"props": ["LocalText", "Text"], "why": "Shield %."},
+  "SwgCuiStatusSpace:armorPercent": {"props": ["LocalText", "Text"], "why": "Armor %."},
+  "SwgCuiStatusSpace:systemPercent": {"props": ["LocalText", "Text"], "why": "Systems %."},
+  "SwgCuiStatusSpace:chassisPercent": {"props": ["LocalText", "Text"], "why": "Chassis %."},
+  "SwgCuiStatusSpace:targetComponent": {"props": ["LocalText", "Text"], "why": "Targeted component name and %."}
+}

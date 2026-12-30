@@ -1,0 +1,139 @@
+{
+ "_comment": "Lookups whose names the C++ builds at runtime (extract_contracts.py records them as dynamic). Expanded by hand from the loops in the source. validate.py merges these into codedata_contracts.json.",
+ "SwgCuiSpaceMissileCount": [
+  {
+   "type": "TUIText",
+   "name": "namemissilelaunch1",
+   "optional": false,
+   "file": "SwgCuiSpaceMissileCount.cpp",
+   "line": 61
+  },
+  {
+   "type": "TUIText",
+   "name": "namemissilelaunch2",
+   "optional": false,
+   "file": "SwgCuiSpaceMissileCount.cpp",
+   "line": 61
+  },
+  {
+   "type": "TUIText",
+   "name": "namemissilelaunch3",
+   "optional": false,
+   "file": "SwgCuiSpaceMissileCount.cpp",
+   "line": 61
+  },
+  {
+   "type": "TUIText",
+   "name": "namemissilelaunch4",
+   "optional": false,
+   "file": "SwgCuiSpaceMissileCount.cpp",
+   "line": 61
+  },
+  {
+   "type": "TUIText",
+   "name": "valuem1",
+   "optional": false,
+   "file": "SwgCuiSpaceMissileCount.cpp",
+   "line": 62
+  },
+  {
+   "type": "TUIText",
+   "name": "valuem2",
+   "optional": false,
+   "file": "SwgCuiSpaceMissileCount.cpp",
+   "line": 62
+  },
+  {
+   "type": "TUIText",
+   "name": "valuem3",
+   "optional": false,
+   "file": "SwgCuiSpaceMissileCount.cpp",
+   "line": 62
+  },
+  {
+   "type": "TUIText",
+   "name": "valuem4",
+   "optional": false,
+   "file": "SwgCuiSpaceMissileCount.cpp",
+   "line": 62
+  },
+  {
+   "type": "TUIText",
+   "name": "namecountermeasures1",
+   "optional": false,
+   "file": "SwgCuiSpaceMissileCount.cpp",
+   "line": 77
+  },
+  {
+   "type": "TUIText",
+   "name": "namecountermeasures2",
+   "optional": false,
+   "file": "SwgCuiSpaceMissileCount.cpp",
+   "line": 77
+  },
+  {
+   "type": "TUIText",
+   "name": "valuecountermeasures1",
+   "optional": false,
+   "file": "SwgCuiSpaceMissileCount.cpp",
+   "line": 78
+  },
+  {
+   "type": "TUIText",
+   "name": "valuecountermeasures2",
+   "optional": false,
+   "file": "SwgCuiSpaceMissileCount.cpp",
+   "line": 78
+  }
+ ],
+ "SwgCuiHudSpace": [
+  {
+   "type": "TUIPage",
+   "name": "RadarPage",
+   "optional": true,
+   "file": "SwgCuiHudSpace.cpp",
+   "line": 217,
+   "note": "ship_station_hud_elements.tab element (multi-crew ships)"
+  },
+  {
+   "type": "TUIPage",
+   "name": "mfdstatuspage",
+   "optional": true,
+   "file": "SwgCuiHudSpace.cpp",
+   "line": 217,
+   "note": "ship_station_hud_elements.tab element (multi-crew ships)"
+  },
+  {
+   "type": "TUIPage",
+   "name": "Toolbar",
+   "optional": true,
+   "file": "SwgCuiHudSpace.cpp",
+   "line": 217,
+   "note": "ship_station_hud_elements.tab element (multi-crew ships)"
+  },
+  {
+   "type": "TUIPage",
+   "name": "Radar",
+   "optional": true,
+   "file": "SwgCuiHudSpace.cpp",
+   "line": 217,
+   "note": "ship_station_hud_elements.tab element (multi-crew ships)"
+  },
+  {
+   "type": "TUIPage",
+   "name": "Flyout",
+   "optional": true,
+   "file": "SwgCuiHudSpace.cpp",
+   "line": 217,
+   "note": "ship_station_hud_elements.tab element (multi-crew ships)"
+  },
+  {
+   "type": "TUIPage",
+   "name": "ShipReticle",
+   "optional": true,
+   "file": "SwgCuiHudSpace.cpp",
+   "line": 217,
+   "note": "ship_station_hud_elements.tab element (multi-crew ships)"
+  }
+ ]
+}

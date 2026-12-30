@@ -1,0 +1,1557 @@
+{
+ "types": {
+  "BaseObject": {
+   "class": "UIBaseObject",
+   "id": "TUIObject",
+   "base": null
+  },
+  "Button": {
+   "class": "UIButton",
+   "id": "TUIButton",
+   "base": "UIWidget"
+  },
+  "ButtonStyle": {
+   "class": "UIButtonStyle",
+   "id": "TUIButtonStyle",
+   "base": "UIWidgetStyle"
+  },
+  "Canvas": {
+   "class": "UICanvas",
+   "id": "TUICanvas",
+   "base": "UIBaseObject"
+  },
+  "Checkbox": {
+   "class": "UICheckbox",
+   "id": "TUICheckbox",
+   "base": "UIWidget"
+  },
+  "CheckboxStyle": {
+   "class": "UICheckboxStyle",
+   "id": "TUICheckboxStyle",
+   "base": "UIWidgetStyle"
+  },
+  "Clock": {
+   "class": "UIClock",
+   "id": "TUIClock",
+   "base": "UIBaseObject"
+  },
+  "ColorEffector": {
+   "class": "UIColorEffector",
+   "id": "TUIColorEffector",
+   "base": "UIEffector"
+  },
+  "ComboBox": {
+   "class": "UIComboBox",
+   "id": "TUIComboBox",
+   "base": "UIPage"
+  },
+  "Composite": {
+   "class": "UIComposite",
+   "id": "TUIComposite",
+   "base": "UIPage"
+  },
+  "Cursor": {
+   "class": "UICursor",
+   "id": "TUICursor",
+   "base": "UIBaseObject"
+  },
+  "CursorSet": {
+   "class": "UICursorSet",
+   "id": "TUICursorSet",
+   "base": "UIBaseObject"
+  },
+  "Data": {
+   "class": "UIData",
+   "id": "TUIData",
+   "base": "UIBaseObject"
+  },
+  "DataSource": {
+   "class": "UIDataSource",
+   "id": "TUIDataSource",
+   "base": "UIDataSourceBase"
+  },
+  "DataSourceBase": {
+   "class": "UIDataSourceBase",
+   "id": "TUIDataSourceBase",
+   "base": "UIBaseObject"
+  },
+  "DataSourceContainer": {
+   "class": "UIDataSourceContainer",
+   "id": "TUIDataSourceContainer",
+   "base": "UIDataSourceBase"
+  },
+  "Deformer": {
+   "class": "UIDeformer",
+   "id": "TUIDeformer",
+   "base": "UIEffector"
+  },
+  "DeformerHUD": {
+   "class": "UIDeformerHUD",
+   "id": "TUIDeformerHUD",
+   "base": "UIDeformer"
+  },
+  "DeformerRotate": {
+   "class": "UIDeformerRotate",
+   "id": "TUIDeformerRotate",
+   "base": "UIDeformer"
+  },
+  "DeformerWave": {
+   "class": "UIDeformerWave",
+   "id": "TUIDeformerWave",
+   "base": "UIDeformer"
+  },
+  "Dropdownbox": {
+   "class": "UIDropdownbox",
+   "id": "TUIDropdownbox",
+   "base": "UIWidget"
+  },
+  "DropdownboxStyle": {
+   "class": "UIDropdownboxStyle",
+   "id": "TUIDropdownboxStyle",
+   "base": "UIWidgetStyle"
+  },
+  "Ellipse": {
+   "class": "UIEllipse",
+   "id": "TUIEllipse",
+   "base": "UIImage"
+  },
+  "FontCharacter": {
+   "class": "UIFontCharacter",
+   "id": "TUIFontCharacter",
+   "base": "UIBaseObject"
+  },
+  "GBuffer": {
+   "class": "UIGBuffer",
+   "id": "TUIGBuffer",
+   "base": "UIWidget"
+  },
+  "Grid": {
+   "class": "UIGrid",
+   "id": "TUIGrid",
+   "base": "UIWidget"
+  },
+  "GridStyle": {
+   "class": "UIGridStyle",
+   "id": "TUIGridStyle",
+   "base": "UIWidgetStyle"
+  },
+  "Image": {
+   "class": "UIImage",
+   "id": "TUIImage",
+   "base": "UIWidget"
+  },
+  "ImageFragment": {
+   "class": "UIImageFragment",
+   "id": "TUIImageFragment",
+   "base": "UIBaseObject"
+  },
+  "ImageFrame": {
+   "class": "UIImageFrame",
+   "id": "TUIImageFrame",
+   "base": "UIImageFragment"
+  },
+  "ImageStyle": {
+   "class": "UIImageStyle",
+   "id": "TUIImageStyle",
+   "base": "UIStyle"
+  },
+  "List": {
+   "class": "UIList",
+   "id": "TUIList",
+   "base": "UIWidget"
+  },
+  "ListStyle": {
+   "class": "UIListStyle",
+   "id": "TUIListStyle",
+   "base": "UIWidgetStyle"
+  },
+  "Listbox": {
+   "class": "UIListbox",
+   "id": "TUIListbox",
+   "base": "UIWidget"
+  },
+  "ListboxStyle": {
+   "class": "UIListboxStyle",
+   "id": "TUIListboxStyle",
+   "base": "UIWidgetStyle"
+  },
+  "LocationEffector": {
+   "class": "UILocationEffector",
+   "id": "TUILocationEffector",
+   "base": "UIEffector"
+  },
+  "Namespace": {
+   "class": "UINamespace",
+   "id": "TUINamespace",
+   "base": "UIBaseObject"
+  },
+  "OpacityEffector": {
+   "class": "UIOpacityEffector",
+   "id": "TUIOpacityEffector",
+   "base": "UIEffector"
+  },
+  "Page": {
+   "class": "UIPage",
+   "id": "TUIPage",
+   "base": "UIWidget"
+  },
+  "Palette": {
+   "class": "UIPalette",
+   "id": "TUIPalette",
+   "base": "UIBaseObject"
+  },
+  "Pie": {
+   "class": "UIPie",
+   "id": "TUIPie",
+   "base": "UIWidget"
+  },
+  "PieStyle": {
+   "class": "UIPieStyle",
+   "id": "TUIPieStyle",
+   "base": "UIWidgetStyle"
+  },
+  "PopupMenu": {
+   "class": "UIPopupMenu",
+   "id": "TUIPopupMenu",
+   "base": "UIPage"
+  },
+  "PopupMenuStyle": {
+   "class": "UIPopupMenuStyle",
+   "id": "TUIPopupMenuStyle",
+   "base": "UIWidgetStyle"
+  },
+  "Progressbar": {
+   "class": "UIProgressbar",
+   "id": "TUIProgressbar",
+   "base": "UIWidget"
+  },
+  "ProgressbarStyle": {
+   "class": "UIProgressbarStyle",
+   "id": "TUIProgressbarStyle",
+   "base": "UIWidgetStyle"
+  },
+  "RadialMenu": {
+   "class": "UIRadialMenu",
+   "id": "TUIRadialMenu",
+   "base": "UIPage"
+  },
+  "RadialMenuStyle": {
+   "class": "UIRadialMenuStyle",
+   "id": "TUIRadialMenuStyle",
+   "base": "UIWidgetStyle"
+  },
+  "RectangleStyle": {
+   "class": "UIRectangleStyle",
+   "id": "TUIRectangleStyle",
+   "base": "UIStyle"
+  },
+  "RotationEffector": {
+   "class": "UIRotationEffector",
+   "id": "TUIRotationEffector",
+   "base": "UIEffector"
+  },
+  "Runner": {
+   "class": "UIRunner",
+   "id": "TUIRunner",
+   "base": "UIPage"
+  },
+  "ScrollLocationEffector": {
+   "class": "UIScrollLocationEffector",
+   "id": "TUIScrollLocationEffector",
+   "base": "UIEffector"
+  },
+  "Scrollbar": {
+   "class": "UIScrollbar",
+   "id": "TUIScrollbar",
+   "base": "UISliderbase"
+  },
+  "SizeEffector": {
+   "class": "UISizeEffector",
+   "id": "TUISizeEffector",
+   "base": "UIEffector"
+  },
+  "Sliderbar": {
+   "class": "UISliderbar",
+   "id": "TUISliderbar",
+   "base": "UISliderbase"
+  },
+  "SliderbarStyle": {
+   "class": "UISliderbarStyle",
+   "id": "TUISliderbarStyle",
+   "base": "UIWidgetStyle"
+  },
+  "Sliderbase": {
+   "class": "UISliderbase",
+   "id": "TUISliderbase",
+   "base": "UIPage"
+  },
+  "Sliderplane": {
+   "class": "UISliderplane",
+   "id": "TUISliderplane",
+   "base": "UIWidget"
+  },
+  "SliderplaneStyle": {
+   "class": "UISliderplaneStyle",
+   "id": "TUISliderplaneStyle",
+   "base": "UIWidgetStyle"
+  },
+  "Style": {
+   "class": "UIStyle",
+   "id": "TUIStyle",
+   "base": "UIBaseObject"
+  },
+  "TabbedPane": {
+   "class": "UITabbedPane",
+   "id": "TUITabbedPane",
+   "base": "UIPage"
+  },
+  "TabbedPaneStyle": {
+   "class": "UITabbedPaneStyle",
+   "id": "TUITabbedPaneStyle",
+   "base": "UIWidgetStyle"
+  },
+  "Table": {
+   "class": "UITable",
+   "id": "TUITable",
+   "base": "UIWidget"
+  },
+  "TableHeader": {
+   "class": "UITableHeader",
+   "id": "TUITableHeader",
+   "base": "UIPage"
+  },
+  "TableModel": {
+   "class": "UITableModel",
+   "id": "TUITableModel",
+   "base": "UIBaseObject"
+  },
+  "TableModelDefault": {
+   "class": "UITableModelDefault",
+   "id": "TUITableModelDefault",
+   "base": "UITableModel"
+  },
+  "Template": {
+   "class": "UITemplate",
+   "id": "TUITemplate",
+   "base": "UIBaseObject"
+  },
+  "Text": {
+   "class": "UIText",
+   "id": "TUIText",
+   "base": "UIWidget"
+  },
+  "TextStyle": {
+   "class": "UITextStyle",
+   "id": "TUITextStyle",
+   "base": "UIStyle"
+  },
+  "TextStyleManager": {
+   "class": "UITextStyleManager",
+   "id": "TUITextStyleManager",
+   "base": "UIBaseObject"
+  },
+  "Textbox": {
+   "class": "UITextbox",
+   "id": "TUITextbox",
+   "base": "UIWidget"
+  },
+  "TextboxStyle": {
+   "class": "UITextboxStyle",
+   "id": "TUITextboxStyle",
+   "base": "UIWidgetStyle"
+  },
+  "TooltipStyle": {
+   "class": "UITooltipStyle",
+   "id": "TUITooltipStyle",
+   "base": "UIWidgetStyle"
+  },
+  "TreeView": {
+   "class": "UITreeView",
+   "id": "TUITreeView",
+   "base": "UIWidget"
+  },
+  "TreeViewStyle": {
+   "class": "UITreeViewStyle",
+   "id": "TUITreeViewStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UITabSet": {
+   "class": "UITabSet",
+   "id": "TUITabSet",
+   "base": "UIWidget"
+  },
+  "UITabSetStyle": {
+   "class": "UITabSetStyle",
+   "id": "TUITabSetStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UIWidgetRectangleStyles": {
+   "class": "UIWidgetRectangleStyles",
+   "id": null,
+   "base": null
+  },
+  "VolumePage": {
+   "class": "UIVolumePage",
+   "id": "TUIVolumePage",
+   "base": "UIPage"
+  },
+  "Widget": {
+   "class": "UIWidget",
+   "id": null,
+   "base": null
+  },
+  "WidgetStyle": {
+   "class": "UIWidgetStyle",
+   "id": "TUIWidgetStyle",
+   "base": "UIStyle"
+  }
+ },
+ "classes": {
+  "UIBaseObject": {
+   "id": "TUIObject",
+   "base": null
+  },
+  "UIButton": {
+   "id": "TUIButton",
+   "base": "UIWidget"
+  },
+  "UIButtonStyle": {
+   "id": "TUIButtonStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UICanvas": {
+   "id": "TUICanvas",
+   "base": "UIBaseObject"
+  },
+  "UICanvasGenerator": {
+   "id": "TUICanvasGenerator",
+   "base": "UIBaseObject"
+  },
+  "UICheckbox": {
+   "id": "TUICheckbox",
+   "base": "UIWidget"
+  },
+  "UICheckboxStyle": {
+   "id": "TUICheckboxStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UIClock": {
+   "id": "TUIClock",
+   "base": "UIBaseObject"
+  },
+  "UIColorEffector": {
+   "id": "TUIColorEffector",
+   "base": "UIEffector"
+  },
+  "UIComboBox": {
+   "id": "TUIComboBox",
+   "base": "UIPage"
+  },
+  "UIComposite": {
+   "id": "TUIComposite",
+   "base": "UIPage"
+  },
+  "UICursor": {
+   "id": "TUICursor",
+   "base": "UIBaseObject"
+  },
+  "UICursorSet": {
+   "id": "TUICursorSet",
+   "base": "UIBaseObject"
+  },
+  "UIData": {
+   "id": "TUIData",
+   "base": "UIBaseObject"
+  },
+  "UIDataSource": {
+   "id": "TUIDataSource",
+   "base": "UIDataSourceBase"
+  },
+  "UIDataSourceBase": {
+   "id": "TUIDataSourceBase",
+   "base": "UIBaseObject"
+  },
+  "UIDataSourceContainer": {
+   "id": "TUIDataSourceContainer",
+   "base": "UIDataSourceBase"
+  },
+  "UIDeformer": {
+   "id": "TUIDeformer",
+   "base": "UIEffector"
+  },
+  "UIDeformerHUD": {
+   "id": "TUIDeformerHUD",
+   "base": "UIDeformer"
+  },
+  "UIDeformerRotate": {
+   "id": "TUIDeformerRotate",
+   "base": "UIDeformer"
+  },
+  "UIDeformerWave": {
+   "id": "TUIDeformerWave",
+   "base": "UIDeformer"
+  },
+  "UIDropdownbox": {
+   "id": "TUIDropdownbox",
+   "base": "UIWidget"
+  },
+  "UIDropdownboxStyle": {
+   "id": "TUIDropdownboxStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UIEffector": {
+   "id": "TUIEffector",
+   "base": "UIBaseObject"
+  },
+  "UIEllipse": {
+   "id": "TUIEllipse",
+   "base": "UIImage"
+  },
+  "UIFontCharacter": {
+   "id": "TUIFontCharacter",
+   "base": "UIBaseObject"
+  },
+  "UIGBuffer": {
+   "id": "TUIGBuffer",
+   "base": "UIWidget"
+  },
+  "UIGrid": {
+   "id": "TUIGrid",
+   "base": "UIWidget"
+  },
+  "UIGridStyle": {
+   "id": "TUIGridStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UIImage": {
+   "id": "TUIImage",
+   "base": "UIWidget"
+  },
+  "UIImageFragment": {
+   "id": "TUIImageFragment",
+   "base": "UIBaseObject"
+  },
+  "UIImageFrame": {
+   "id": "TUIImageFrame",
+   "base": "UIImageFragment"
+  },
+  "UIImageStyle": {
+   "id": "TUIImageStyle",
+   "base": "UIStyle"
+  },
+  "UIList": {
+   "id": "TUIList",
+   "base": "UIWidget"
+  },
+  "UIListStyle": {
+   "id": "TUIListStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UIListbox": {
+   "id": "TUIListbox",
+   "base": "UIWidget"
+  },
+  "UIListboxStyle": {
+   "id": "TUIListboxStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UILocationEffector": {
+   "id": "TUILocationEffector",
+   "base": "UIEffector"
+  },
+  "UINamespace": {
+   "id": "TUINamespace",
+   "base": "UIBaseObject"
+  },
+  "UIOpacityEffector": {
+   "id": "TUIOpacityEffector",
+   "base": "UIEffector"
+  },
+  "UIPage": {
+   "id": "TUIPage",
+   "base": "UIWidget"
+  },
+  "UIPalette": {
+   "id": "TUIPalette",
+   "base": "UIBaseObject"
+  },
+  "UIPie": {
+   "id": "TUIPie",
+   "base": "UIWidget"
+  },
+  "UIPieStyle": {
+   "id": "TUIPieStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UIPopupMenu": {
+   "id": "TUIPopupMenu",
+   "base": "UIPage"
+  },
+  "UIPopupMenuStyle": {
+   "id": "TUIPopupMenuStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UIProgressbar": {
+   "id": "TUIProgressbar",
+   "base": "UIWidget"
+  },
+  "UIProgressbarStyle": {
+   "id": "TUIProgressbarStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UIRadialMenu": {
+   "id": "TUIRadialMenu",
+   "base": "UIPage"
+  },
+  "UIRadialMenuStyle": {
+   "id": "TUIRadialMenuStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UIRectangleStyle": {
+   "id": "TUIRectangleStyle",
+   "base": "UIStyle"
+  },
+  "UIRotationEffector": {
+   "id": "TUIRotationEffector",
+   "base": "UIEffector"
+  },
+  "UIRunner": {
+   "id": "TUIRunner",
+   "base": "UIPage"
+  },
+  "UIScrollLocationEffector": {
+   "id": "TUIScrollLocationEffector",
+   "base": "UIEffector"
+  },
+  "UIScrollbar": {
+   "id": "TUIScrollbar",
+   "base": "UISliderbase"
+  },
+  "UISizeEffector": {
+   "id": "TUISizeEffector",
+   "base": "UIEffector"
+  },
+  "UISliderbar": {
+   "id": "TUISliderbar",
+   "base": "UISliderbase"
+  },
+  "UISliderbarStyle": {
+   "id": "TUISliderbarStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UISliderbase": {
+   "id": "TUISliderbase",
+   "base": "UIPage"
+  },
+  "UISliderplane": {
+   "id": "TUISliderplane",
+   "base": "UIWidget"
+  },
+  "UISliderplaneStyle": {
+   "id": "TUISliderplaneStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UIStyle": {
+   "id": "TUIStyle",
+   "base": "UIBaseObject"
+  },
+  "UITabSet": {
+   "id": "TUITabSet",
+   "base": "UIWidget"
+  },
+  "UITabSetStyle": {
+   "id": "TUITabSetStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UITabbedPane": {
+   "id": "TUITabbedPane",
+   "base": "UIPage"
+  },
+  "UITabbedPaneStyle": {
+   "id": "TUITabbedPaneStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UITable": {
+   "id": "TUITable",
+   "base": "UIWidget"
+  },
+  "UITableHeader": {
+   "id": "TUITableHeader",
+   "base": "UIPage"
+  },
+  "UITableModel": {
+   "id": "TUITableModel",
+   "base": "UIBaseObject"
+  },
+  "UITableModelDefault": {
+   "id": "TUITableModelDefault",
+   "base": "UITableModel"
+  },
+  "UITemplate": {
+   "id": "TUITemplate",
+   "base": "UIBaseObject"
+  },
+  "UIText": {
+   "id": "TUIText",
+   "base": "UIWidget"
+  },
+  "UITextStyle": {
+   "id": "TUITextStyle",
+   "base": "UIStyle"
+  },
+  "UITextStyleManager": {
+   "id": "TUITextStyleManager",
+   "base": "UIBaseObject"
+  },
+  "UITextbox": {
+   "id": "TUITextbox",
+   "base": "UIWidget"
+  },
+  "UITextboxStyle": {
+   "id": "TUITextboxStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UITooltipStyle": {
+   "id": "TUITooltipStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UITreeView": {
+   "id": "TUITreeView",
+   "base": "UIWidget"
+  },
+  "UITreeViewStyle": {
+   "id": "TUITreeViewStyle",
+   "base": "UIWidgetStyle"
+  },
+  "UIUnknown": {
+   "id": "TUIUnknown",
+   "base": "UIWidget"
+  },
+  "UIVolumePage": {
+   "id": "TUIVolumePage",
+   "base": "UIPage"
+  },
+  "UIWidgetStyle": {
+   "id": "TUIWidgetStyle",
+   "base": "UIStyle"
+  }
+ },
+ "properties": {
+  "ColumnSizeInfo": {
+   "Width": "",
+   "Constant": "",
+   "Proportion": ""
+  },
+  "UIBaseObject": {
+   "Name": "T_string",
+   "ObjectLoadedFrom": ""
+  },
+  "UIButton": {
+   "Icon": "T_object",
+   "IconAlignment": "T_string",
+   "IconColor": "T_color",
+   "IconMargin": "T_rect",
+   "IconMaxSize": "T_point",
+   "IconMinSize": "T_point",
+   "IconShrink": "T_bool",
+   "IconStretch": "T_bool",
+   "IsCancelButton": "T_bool",
+   "IsDefaultButton": "T_bool",
+   "LocalText": "T_string",
+   "MaxTextLines": "T_string",
+   "MouseOverSound": "T_string",
+   "OnPress": "T_string",
+   "PressSound": "T_string",
+   "ReleaseSound": "T_string",
+   "Style": "T_object",
+   "Text": "T_string",
+   "TextCapital": "T_bool",
+   "Toggle": "T_string",
+   "ToggleDown": "T_string",
+   "RenderIconBehind": "T_bool"
+  },
+  "UIButtonStyle": {
+   "DisabledIconColor": "T_color",
+   "DisabledTextColor": "T_color",
+   "DisabledTextMargin": "T_rect",
+   "DisabledTextStyle": "T_object",
+   "MouseOverIconColor": "T_color",
+   "MouseOverSound": "T_string",
+   "MouseOverTextColor": "T_color",
+   "MouseOverTextMargin": "T_rect",
+   "MouseOverTextStyle": "T_object",
+   "NormalIconColor": "T_color",
+   "NormalTextColor": "T_color",
+   "NormalTextMargin": "T_rect",
+   "NormalTextStyle": "T_object",
+   "PressSound": "T_string",
+   "PressedIconColor": "T_color",
+   "PressedTextColor": "T_color",
+   "PressedTextMargin": "T_rect",
+   "PressedTextStyle": "T_object",
+   "ReleaseSound": "T_string",
+   "SelectedIconColor": "T_color",
+   "SelectedTextColor": "T_color",
+   "SelectedTextMargin": "T_rect",
+   "SelectedTextStyle": "T_object",
+   "TextAlignment": "T_string",
+   "TextAlignmentVertical": "T_string",
+   "TextCapital": "T_bool"
+  },
+  "UICheckbox": {
+   "Alignment": "T_string",
+   "Checked": "T_bool",
+   "LocalText": "",
+   "MaxLines": "T_int",
+   "OnSet": "T_string",
+   "OnUnset": "T_string",
+   "Radio": "T_bool",
+   "SetSound": "T_string",
+   "Style": "T_object",
+   "Text": "T_string",
+   "TextColor": "T_color",
+   "UnsetSound": "T_string"
+  },
+  "UICheckboxStyle": {
+   "NormalTextStyle": "T_object",
+   "NormalUncheckedImage": "T_object",
+   "NormalCheckedImage": "T_object",
+   "SelectedUncheckedImage": "T_object",
+   "SelectedCheckedImage": "T_object",
+   "DisabledTextStyle": "T_object",
+   "DisabledUncheckedImage": "T_object",
+   "DisabledCheckedImage": "T_object",
+   "TextOffset": "T_point",
+   "SetSound": "T_string",
+   "UnsetSound": "T_string"
+  },
+  "UIColorEffector": {
+   "Speed": "T_float",
+   "TargetColor": "T_color",
+   "TargetColor2": "T_color",
+   "Cycling": "T_bool",
+   "Background": "T_bool",
+   "BackgroundTint": "T_bool",
+   "Icon": "T_bool",
+   "RestoreColor": "T_bool",
+   "ForceColor": "T_bool"
+  },
+  "UIComboBox": {
+   "ButtonMargin": "T_rect",
+   "ButtonStyle": "T_object",
+   "ButtonWidth": "T_int",
+   "Editable": "T_bool",
+   "ListMargin": "T_rect",
+   "ListStyle": "T_object",
+   "ScrollbarMargin": "T_rect",
+   "ScrollbarStyle": "T_object",
+   "TextboxMargin": "T_rect",
+   "TextboxStyle": "T_object",
+   "DataSource": "T_object",
+   "DropDownHeight": "T_int",
+   "SelectedIndex": "T_int",
+   "SelectedText": "T_string",
+   "ScrollbarWidth": "T_int",
+   "SelectedItem": ""
+  },
+  "UIComposite": {
+   "Orientation": "T_string",
+   "Spacing": "T_int",
+   "SpacingType": "T_string",
+   "Alignment": "T_string",
+   "Padding": "T_string",
+   "FillRemainder": "T_bool"
+  },
+  "UICursor": {
+   "ImageStyle": "T_object",
+   "HotSpot": "T_point"
+  },
+  "UICursorSet": {
+   "Count": "T_int"
+  },
+  "UIDeformerHUD": {
+   "WarpScale": "T_float",
+   "WarpShift": "T_float"
+  },
+  "UIDeformerRotate": {
+   "HorizontalActive": "T_bool",
+   "HorizontalRight": "T_bool",
+   "VerticalActive": "T_bool",
+   "VerticalDown": "T_bool",
+   "FromTheCenter": "T_bool",
+   "DurationInSeconds": "T_float",
+   "StartDelayInSeconds": "T_float",
+   "SlideIn": "T_bool",
+   "RotateStartDegrees": "T_float",
+   "RotateStopDegrees": "T_float",
+   "RotateStopThenHold": "T_bool"
+  },
+  "UIDeformerWave": {
+   "WaveStrength": "T_floatPoint",
+   "WaveStrengthEnd": "T_floatPoint",
+   "WaveFrequency": "T_floatPoint",
+   "WaveFrequencyEnd": "T_floatPoint",
+   "WaveDuration": "T_float",
+   "WaveSingleShot": "T_bool"
+  },
+  "UIDropdownbox": {
+   "DataSource": "T_object",
+   "OnSelect": "T_object",
+   "SelectedItem": "",
+   "SelectedItemIndex": "T_int",
+   "Style": "T_object",
+   "RowTemplate": "T_object",
+   "OpenSound": "T_string",
+   "CloseSound": "T_string"
+  },
+  "UIDropdownboxStyle": {
+   "CloseSound": "T_string",
+   "Disabled.Background": "T_object",
+   "Disabled.DownArrow": "T_object",
+   "Disabled.StartCap": "T_object",
+   "DropBy": "T_int",
+   "Listbox.Style": "T_object",
+   "Normal.Background": "T_object",
+   "Normal.DownArrow": "T_object",
+   "Normal.StartCap": "T_object",
+   "OpenSound": "T_string",
+   "Padding": "T_rect",
+   "Pressed.Background": "T_object",
+   "Pressed.DownArrow": "T_object",
+   "Pressed.StartCap": "T_object",
+   "Selected.Background": "T_object",
+   "Selected.DownArrow": "T_object",
+   "Selected.StartCap": "T_object"
+  },
+  "UIEllipse": {
+   "ArcBegin": "T_float",
+   "ArcEnd": "T_float",
+   "InnerRadiusColor": "T_color",
+   "InnerRadiusOpacity": "T_float",
+   "Thickness": "T_float",
+   "ThicknessOuter": "T_float",
+   "CircleSegments": "T_int",
+   "LineSegments": "T_int"
+  },
+  "UIFontCharacter": {
+   "Code": "T_int",
+   "Advance": "T_int",
+   "AdvancePre": "T_int",
+   "SourceRect": "T_rect",
+   "SourceFile": "T_string"
+  },
+  "UIGrid": {
+   "CellCount": "T_point",
+   "CellSize": "T_point",
+   "DataSource": "T_object",
+   "SelectedItem": "",
+   "Style": "T_object"
+  },
+  "UIGridStyle": {
+   "Normal.Background": "T_object",
+   "Normal.Junction": "T_object",
+   "Normal.VStartCap": "T_object",
+   "Normal.VBackground": "T_object",
+   "Normal.VEndCap": "T_object",
+   "Normal.HStartCap": "T_object",
+   "Normal.HBackground": "T_object",
+   "Normal.HEndCap": "T_object",
+   "Selected.Background": "T_object",
+   "Selected.Junction": "T_object",
+   "Selected.VStartCap": "T_object",
+   "Selected.VBackground": "T_object",
+   "Selected.VEndCap": "T_object",
+   "Selected.HStartCap": "T_object",
+   "Selected.HBackground": "T_object",
+   "Selected.HEndCap": "T_object"
+  },
+  "UIImage": {
+   "SourceRect": "T_rect",
+   "SourceResource": "T_object",
+   "Stretch": "T_bool",
+   "Style": "T_object"
+  },
+  "UIImageFragment": {
+   "Offset": "T_point",
+   "OffsetProportional": "T_point",
+   "SourceRect": "T_rect",
+   "Source": "T_string"
+  },
+  "UIImageFrame": {
+   "Duration": "T_int"
+  },
+  "UIImageStyle": {
+   "Loop": "T_bool",
+   "Reversing": "T_bool",
+   "Playtime": "T_float",
+   "OpacityRelativeMin": "T_float"
+  },
+  "UIList": {
+   "DataSource": "T_object",
+   "RenderSeperatorLines": "T_bool",
+   "SelectedRow": "T_int",
+   "SelectedRows": "T_string",
+   "SelectedRowCount": "",
+   "SelectionAllowedMultiRow": "T_bool",
+   "SelectionClickToggleMode": "T_bool",
+   "SelectionAllowedDragSelection": "T_bool",
+   "SelectionAllowedKeySelection": "T_bool",
+   "Style": "T_object",
+   "ScrollWheelSelection": "T_bool",
+   "SelectedItem": "",
+   "OnSelectionChanged": "T_string"
+  },
+  "UIListStyle": {
+   "BackgroundColor": "T_color",
+   "BackgroundOpacity": "T_float",
+   "CellHeight": "T_int",
+   "CellPadding": "T_point",
+   "DefaultTextColor": "T_color",
+   "DefaultTextStyle": "T_object",
+   "GridColor": "T_color",
+   "Margin": "T_rect",
+   "SelectionColorBackground": "T_color",
+   "SelectionColorRect": "T_color",
+   "SelectionTextColor": "T_color"
+  },
+  "UIListbox": {
+   "DataSource": "T_object",
+   "OnSelect": "T_string",
+   "OnDoubleClick": "T_string",
+   "SelectedItem": "",
+   "SelectedItemIndex": "T_int",
+   "Style": "T_object",
+   "RowTemplate": "T_object",
+   "AutoScrollSpeed": "T_float"
+  },
+  "UIListboxStyle": {
+   "GridStyle": "T_object",
+   "Layout": "T_string"
+  },
+  "UILocationEffector": {
+   "Speed": "T_point",
+   "TargetLocation": "T_point"
+  },
+  "UIOpacityEffector": {
+   "Speed": "T_float",
+   "TargetOpacity": "T_float",
+   "TargetOpacity2": "T_float",
+   "Background": "T_bool",
+   "Cycling": "T_bool"
+  },
+  "UIPage": {
+   "DoNotPackChildren": "T_bool",
+   "ParentSize": "T_bool"
+  },
+  "UIPalette": {
+   "Reset": "",
+   "AccentDark": "",
+   "AccentLight": "",
+   "BaseDark": "",
+   "BaseLight": "",
+   "Highlight": "",
+   "TextDark": "",
+   "TextLight": "",
+   "SpaceEnabled": ""
+  },
+  "UIPie": {
+   "PieInnerRadiusType": "T_string",
+   "PieSegmentStretchType": "T_string",
+   "PieWinding": "T_string",
+   "PieInnerRadius": "T_int",
+   "PieInnerRadiusPackInfo": "T_point",
+   "PieAngleStart": "T_float",
+   "PieAngleClipFinish": "T_float",
+   "PieUseTextureOnce": "",
+   "PieValue": "T_float",
+   "Style": "T_object",
+   "PieColor": "T_color",
+   "PieOpacity": "T_float",
+   "SquaredOff": "T_bool"
+  },
+  "UIPieStyle": {
+   "ImageStyle": "T_object",
+   "ImageBottomWidth": "T_int",
+   "ImageSegmentAngle": "T_float",
+   "ImageUvs": "",
+   "ImageAutoAngle": "T_bool"
+  },
+  "UIPopupMenu": {
+   "DataSource": "T_object",
+   "Style": "T_object"
+  },
+  "UIPopupMenuStyle": {
+   "BackgroundOpacity": "T_float",
+   "ButtonStyle": "T_object",
+   "ButtonStyleLabel": "T_object",
+   "IconSubmenu": "T_object",
+   "ItemHeight": "T_int"
+  },
+  "UIProgressbar": {
+   "Progress": "",
+   "Style": "T_object"
+  },
+  "UIProgressbarStyle": {
+   "Background": "T_object",
+   "Bar.Background": "T_object",
+   "Bar.EndCap": "T_object",
+   "Bar.StartCap": "T_object",
+   "EndCap": "T_object",
+   "Inverted": "T_bool",
+   "Layout": "T_string",
+   "StartCap": "T_object",
+   "StepSize": "T_int"
+  },
+  "UIRadialMenu": {
+   "DataSource": "T_object",
+   "Style": "T_object",
+   "PopupDataNamespace": "T_object",
+   "RadialCenterPrototype": "T_object",
+   "RadialCenterMargin": "T_rect"
+  },
+  "UIRadialMenuStyle": {
+   "ItemHeight": "T_int",
+   "ItemMargin": "T_point",
+   "ItemRadius": "T_int",
+   "ButtonStyleNW": "T_object",
+   "ButtonStyleN": "T_object",
+   "ButtonStyleNE": "T_object",
+   "ButtonStyleE": "T_object",
+   "ButtonStyleSE": "T_object",
+   "ButtonStyleS": "T_object",
+   "ButtonStyleSW": "T_object",
+   "ButtonStyleW": "T_object",
+   "ItemPopupTimeout": "T_int",
+   "PopupStyleNW": "T_object",
+   "PopupStyleN": "T_object",
+   "PopupStyleNE": "T_object",
+   "PopupStyleE": "T_object",
+   "PopupStyleSE": "T_object",
+   "PopupStyleS": "T_object",
+   "PopupStyleSW": "T_object",
+   "PopupStyleW": "T_object"
+  },
+  "UIRectangleStyle": {
+   "North": "T_object",
+   "NorthStretch": "T_bool",
+   "NorthShrink": "T_bool",
+   "NorthEast": "T_object",
+   "NorthWest": "T_object",
+   "South": "T_object",
+   "SouthStretch": "T_bool",
+   "SouthShrink": "T_bool",
+   "SouthEast": "T_object",
+   "SouthWest": "T_object",
+   "East": "T_object",
+   "EastStretch": "T_bool",
+   "EastShrink": "T_bool",
+   "West": "T_object",
+   "WestStretch": "T_bool",
+   "WestShrink": "T_bool",
+   "Center": "T_object",
+   "CenterStretchH": "T_bool",
+   "CenterStretchV": "T_bool",
+   "CenterShrinkH": "T_bool",
+   "CenterShrinkV": "T_bool",
+   "Color": "T_color",
+   "Opacity": "T_float",
+   "RemainderVertical": "T_string",
+   "RemainderHorizontal": "T_string",
+   "OpacityRelativeMin": "T_float"
+  },
+  "UIRotationEffector": {
+   "Period": "T_float",
+   "Cycling": "T_bool",
+   "Target": "T_float"
+  },
+  "UIRunner": {
+   "RunAdvance": "T_int",
+   "RunDelayAdvance": "T_int",
+   "RunDelayRestart": "T_int",
+   "RunLoops": "T_int",
+   "RunPaused": "T_bool",
+   "RunReversing": "T_bool",
+   "RunSimultaneous": "T_int",
+   "RunSpacing": "T_int",
+   "RunWrapAround": "T_bool",
+   "RunOffDuringRestart": "T_bool",
+   "RunEffectorsOn": "T_string",
+   "RunEffectorsOff": "T_string",
+   "RunRandomizedPosition": "T_bool"
+  },
+  "UIScrollLocationEffector": {
+   "Speed": "T_point",
+   "TargetScrollLocation": "T_point"
+  },
+  "UIScrollbar": {
+   "AutoVisibility": "T_bool",
+   "Control": "T_object"
+  },
+  "UISizeEffector": {
+   "Speed": "T_point",
+   "TargetSize": "T_point"
+  },
+  "UISliderbar": {
+   "LowerLimit": "T_int",
+   "UpperLimit": "T_int",
+   "UpperLimitAllowed": "T_int",
+   "UpperLimitAllowedEnabled": "T_bool",
+   "Value": "T_int"
+  },
+  "UISliderbarStyle": {
+   "Layout": "",
+   "ButtonStyleStart": "T_object",
+   "ButtonStyleEnd": "T_object",
+   "ButtonStyleThumb": "T_object",
+   "ButtonStyleTrack": "T_object",
+   "ButtonStyleDisabledTrack": "T_object",
+   "ButtonStyleOverlay": "T_object",
+   "ButtonLengthStart": "T_int",
+   "ButtonLengthEnd": "T_int",
+   "ButtonLengthThumb": "T_int",
+   "ButtonMarginStart": "T_rect",
+   "ButtonMarginEnd": "T_rect",
+   "ButtonMarginThumb": "T_rect",
+   "ButtonMarginTrack": "T_rect",
+   "ButtonMarginDisabledTrack": "T_rect",
+   "ButtonMarginOverlay": "T_rect"
+  },
+  "UISliderbase": {
+   "OnSliderChange": "",
+   "Style": "T_object",
+   "ValueUpdateContinuous": "T_bool"
+  },
+  "UISliderplane": {
+   "LowerLimit": "T_point",
+   "OnChange": "T_string",
+   "Style": "T_object",
+   "UpperLimit": "T_point",
+   "Value": "T_point",
+   "ValueUpdateContinuous": "T_bool"
+  },
+  "UISliderplaneStyle": {
+   "Layout": "T_string",
+   "StartCap": "T_object",
+   "Background": "T_object",
+   "EndCap": "T_object",
+   "Slider": "T_object"
+  },
+  "UITabSet": {
+   "Style": "T_object",
+   "Template": "T_object"
+  },
+  "UITabSetStyle": {
+   "ActiveTabStartCap": "T_object",
+   "ActiveTabBackground": "T_object",
+   "ActiveTabEndCap": "T_object",
+   "InactiveTabStartCap": "T_object",
+   "InactiveTabBackground": "T_object",
+   "InactiveTabEndCap": "T_object",
+   "BodyTopLeft": "T_object",
+   "BodyTop": "T_object",
+   "BodyTopRight": "T_object",
+   "BodyRight": "T_object",
+   "BodyBottomRight": "T_object",
+   "BodyBottom": "T_object",
+   "BodyBottomLeft": "T_object",
+   "BodyLeft": "T_object",
+   "BodyFill": "T_object",
+   "Layout": ""
+  },
+  "UITabbedPane": {
+   "DataSource": "T_object",
+   "ActiveTab": "T_int",
+   "Style": "T_object",
+   "TargetPage": "T_object",
+   "TabObject": ""
+  },
+  "UITabbedPaneStyle": {
+   "ButtonStyle": "T_object",
+   "ButtonStyleLeft": "T_object",
+   "ButtonStyleRight": "T_object"
+  },
+  "UITable": {
+   "CellHeight": "T_int",
+   "CellPadding": "T_point",
+   "ColumnResizePolicy": "",
+   "ColumnSizeDataSource": "T_object",
+   "DefaultTextColor": "T_color",
+   "DefaultTextStyle": "T_object",
+   "DrawGridLines": "T_bool",
+   "GridColorHorizontal": "T_color",
+   "GridColorVertical": "T_color",
+   "GridEdgeVertical": "T_bool",
+   "ScrollWheelSelection": "T_bool",
+   "SelectedRow": "T_int",
+   "SelectedRowCount": "",
+   "SelectionAllowedMultiRow": "T_bool",
+   "SelectionAllowedRow": "T_bool",
+   "SelectionColorBackground": "T_color",
+   "SelectionColorRect": "T_color",
+   "SelectionMultipleOnDrag": "T_bool",
+   "SelectionTextColor": "T_color",
+   "TableModel": "T_object",
+   "LogicalRowIndex": "",
+   "DoubleClickOkayButton": ""
+  },
+  "UITableHeader": {
+   "Table": "T_object",
+   "ButtonStyle": "T_object",
+   "ImageSortUp": "T_object",
+   "ImageSortDown": "T_object",
+   "CursorResize": "T_object",
+   "PadFront": "T_bool",
+   "PadBack": "T_bool"
+  },
+  "UITableModelDefault": {
+   "DataSourceContainer": "T_object"
+  },
+  "UITemplate": {
+   "Size": "T_point",
+   "Template": "T_object"
+  },
+  "UIText": {
+   "ColorCarat": "T_color",
+   "ColorSelection": "T_color",
+   "CursorMark": "T_int",
+   "CursorPoint": "T_int",
+   "Editable": "T_bool",
+   "EditableUnicode": "T_bool",
+   "LocalText": "T_string",
+   "Margin": "T_rect",
+   "MaxLines": "T_int",
+   "OpacityCarat": "T_float",
+   "OpacitySelection": "T_float",
+   "PreLocalized": "T_bool",
+   "Font": "T_object",
+   "Text": "T_string",
+   "TextAlignment": "T_string",
+   "TextAlignmentVertical": "T_string",
+   "TextColor": "T_color",
+   "TextCapital": "T_bool",
+   "TextSelectable": "T_bool",
+   "TextUnroll": "T_bool",
+   "TextUnrollOnce": "T_bool",
+   "TextUnrollSpeed": "T_float",
+   "TextUnrollSound": "T_string",
+   "TruncateElipsis": "T_bool",
+   "IME": "T_bool",
+   "DropShadow": "T_bool",
+   "DropShadowAutoDetect": "T_bool"
+  },
+  "UITextStyle": {
+   "Leading": "T_int",
+   "DropShadowDepth": "T_point",
+   "DropShadowsEnabled": "T_bool"
+  },
+  "UITextStyleManager": {
+   "FontFaces": "",
+   "FontLocale": ""
+  },
+  "UITextbox": {
+   "MaxLength": "T_int",
+   "MaxLines": "T_int",
+   "OnChange": "T_string",
+   "OnOverflow": "T_string",
+   "Password": "T_bool",
+   "Style": "T_object",
+   "Text": "T_string",
+   "LocalText": "",
+   "WrapWidth": "T_string",
+   "Editable": "T_bool",
+   "TextColor": "T_color",
+   "NumericInteger": "T_bool",
+   "NumericFloat": "T_bool",
+   "NumericNegative": "T_bool",
+   "EditableUnicode": "T_bool",
+   "IME": "T_string"
+  },
+  "UITextboxStyle": {
+   "CaratColor": "T_color",
+   "CaratWidth": "T_int",
+   "Cursor": "T_object",
+   "DisabledGridStyle": "T_object",
+   "DisabledTextStyle": "T_object",
+   "NormalGridStyle": "T_object",
+   "NormalTextStyle": "T_object",
+   "SelectedGridStyle": "T_object",
+   "SelectedTextStyle": "T_object",
+   "SelectionColor": "T_color",
+   "SelectionOpacity": "T_float",
+   "TextColor": "T_color",
+   "SoundKeyclick": "T_string",
+   "TextPadding": "T_rect"
+  },
+  "UITooltipStyle": {
+   "BackgroundOpacity": "T_float",
+   "DataSource": "T_object",
+   "GridStyle": "T_object",
+   "MaxWidth": "T_int",
+   "Template": "T_object",
+   "TextColor": "T_color",
+   "TextPadding": "T_rect",
+   "TextStyle": "T_object"
+  },
+  "UITreeView": {
+   "DataSourceContainer": "T_object",
+   "ScrollWheelSelection": "T_bool",
+   "SelectedRow": "T_int",
+   "SelectedRowCount": "",
+   "SelectionAllowedMultiRow": "T_bool",
+   "ShowIcon": "T_bool",
+   "ShowNavigationIcons": "T_bool",
+   "Style": "T_object"
+  },
+  "UITreeViewStyle": {
+   "CellHeight": "T_int",
+   "CellPadding": "T_point",
+   "DefaultTextColor": "T_color",
+   "DefaultTextColorHighlight": "T_color",
+   "DefaultTextColorLowlight": "T_color",
+   "DefaultTextStyle": "T_object",
+   "GridColor": "T_color",
+   "ImageStyleCollapsed": "T_object",
+   "ImageStyleExpanded": "T_object",
+   "Indentation": "T_int",
+   "SelectionColorBackground": "T_color",
+   "SelectionColorRect": "T_color",
+   "SelectionTextColor": "T_color",
+   "SelectionTextColorHighlight": "T_color",
+   "SelectionTextColorLowlight": "T_color"
+  },
+  "UIUnknown": {
+   "Type": "T_string"
+  },
+  "UIVolumePage": {
+   "CellSize": "T_point",
+   "CellPadding": "T_point",
+   "CellMax": "T_int",
+   "CellCount": "T_point",
+   "CellCountFixed": "T_point",
+   "CellForceDragable": "T_bool",
+   "CellSelectable": "T_bool",
+   "CellDragAccepts": "",
+   "MultiSelection": "T_bool",
+   "CellAlignmentV": "T_string",
+   "CellAlignmentH": "T_string",
+   "CellSelectionOverlay": "T_object",
+   "CellSelectionOverlayOpacity": "T_float",
+   "DoNotOverrideMaximumSize": "T_bool"
+  },
+  "UIWidget": {
+   "AbsorbsInput": "T_string",
+   "AbsorbsTab": "T_string",
+   "AcceptsMoveFromChildren": "T_bool",
+   "Activated": "T_string",
+   "AutoRegister": "T_string",
+   "BackgroundColor": "T_color",
+   "BackgroundColorA": "",
+   "BackgroundColorB": "",
+   "BackgroundColorG": "",
+   "BackgroundColorR": "",
+   "BackgroundOpacity": "T_string",
+   "BackgroundScrolls": "T_string",
+   "BackgroundTint": "T_color",
+   "BackgroundTintA": "",
+   "BackgroundTintB": "",
+   "BackgroundTintG": "",
+   "BackgroundTintR": "",
+   "Color": "T_color",
+   "ColorB": "",
+   "ColorG": "",
+   "ColorR": "",
+   "ContextCapable": "T_string",
+   "ContextCapableAlternate": "T_string",
+   "ContextToParent": "T_string",
+   "Cursor": "T_object",
+   "CursorSet": "T_object",
+   "CustomDragWidget": "T_string",
+   "DragAccepts": "T_string",
+   "DragBadCursor": "T_object",
+   "DragGoodCursor": "T_object",
+   "DragType": "T_string",
+   "Dragable": "T_string",
+   "DropToParent": "T_string",
+   "Enabled": "T_string",
+   "Focus": "",
+   "ForwardMoveToParent": "T_bool",
+   "GetsInput": "T_string",
+   "LocalTooltip": "T_string",
+   "Location": "T_point",
+   "LocationX": "T_int",
+   "LocationY": "T_int",
+   "LockDiagonal": "T_bool",
+   "MaximumSize": "T_string",
+   "MaximumSizeX": "",
+   "MaximumSizeY": "",
+   "MinimumScrollExtent": "T_string",
+   "MinimumSize": "T_string",
+   "MinimumSizeX": "",
+   "MinimumSizeY": "",
+   "OnActivate": "T_string",
+   "OnActivateEffector": "T_string",
+   "OnDeactivate": "T_string",
+   "OnDeactivateEffector": "T_string",
+   "OnDisable": "T_string",
+   "OnDisableEffector": "T_string",
+   "OnEnable": "T_string",
+   "OnEnableEffector": "T_string",
+   "OnHide": "T_string",
+   "OnHideEffector": "T_string",
+   "OnHoverIn": "T_string",
+   "OnHoverInEffector": "T_string",
+   "OnHoverOut": "T_string",
+   "OnHoverOutEffector": "",
+   "OnRunScript": "",
+   "OnShow": "T_string",
+   "OnShowEffector": "T_string",
+   "OnSizeChanged": "",
+   "Opacity": "T_string",
+   "OpacityRelativeMin": "T_string",
+   "PackLocation": "T_string",
+   "PackSize": "T_string",
+   "PalShade": "T_float",
+   "PopupStyle": "T_object",
+   "ResizeInset": "T_int",
+   "Rotation": "T_string",
+   "ScrollExtent": "T_string",
+   "ScrollLocation": "",
+   "ScrollSizeLine": "T_string",
+   "ScrollSizePage": "T_string",
+   "Selectable": "T_string",
+   "Shear": "T_string",
+   "ShrinkWrap": "T_string",
+   "Size": "T_string",
+   "SizeIncrement": "T_string",
+   "SizeX": "",
+   "SizeY": "",
+   "TabRoot": "T_string",
+   "TextOpacityRelativeApply": "T_string",
+   "TextOpacityRelativeMin": "T_string",
+   "Tooltip": "T_string",
+   "TooltipDelay": "T_string",
+   "TooltipStyle": "T_object",
+   "UserDragScrollable": "T_string",
+   "UserMovable": "T_string",
+   "UserResizable": "T_string",
+   "Visible": "T_string"
+  },
+  "UIWidgetRectangleStyles": {
+   "RStyleDefault": "T_object",
+   "RStyleDisabled": "T_object",
+   "RStyleSelected": "T_object",
+   "RStyleMouseOver": "T_object",
+   "RStyleMouseOverSelected": "T_object",
+   "RStyleActivated": "T_object",
+   "RStyleMouseOverActivated": "T_object",
+   "RStyleText": "T_object"
+  },
+  "UIWidgetStyle": {
+   "OnShowEffector": "T_string",
+   "OnHideEffector": "T_string",
+   "OnEnableEffector": "T_string",
+   "OnDisableEffector": "T_string",
+   "MarginHotSpot": "T_rect"
+  }
+ }
+}

@@ -1,0 +1,88 @@
+{
+  "_comment": "Which C++ mediator classes attach to which UI page. Each entry: page (absolute path or a CodeData key looked up on the parent entry's page), classes (contracts from codedata_contracts.json), children (nested entries). 'children_of' = every child Page of the page that CodeData key resolves to, matched by name, like SwgCuiSpaceRadar::buildRadarPages. Source: SWG-Source/client-tools swgClientUserInterface (SwgCuiHudSpace.cpp, SwgCuiHudWindowManagerSpace.cpp, SwgCuiSpaceRadar.cpp, SwgCuiShipReticle.cpp). Servers ship modified clients, so treat a public contract that is ALREADY missing in a server's own file as 'that client differs', not as a crash.",
+  "HudSpace": {
+    "page": "/HudSpace",
+    "classes": [
+      "SwgCuiHud",
+      "SwgCuiHudSpace",
+      "SwgCuiHudWindowManagerSpace"
+    ],
+    "children": {
+      "RadarPage": {
+        "classes": [
+          "SwgCuiSpaceRadar"
+        ],
+        "children_of": {
+          "key": "RadarTypes",
+          "by_name": {
+            "radarSpherical": [
+              "SwgCuiSpaceRadarSpherical"
+            ],
+            "radarSpherical2": [
+              "SwgCuiSpaceRadarSpherical2"
+            ],
+            "radarPlanar": [
+              "SwgCuiSpaceRadarPlanar"
+            ]
+          }
+        }
+      },
+      "AllTargets": {
+        "classes": [
+          "SwgCuiAllTargets",
+          "SwgCuiAllTargetsSpace"
+        ]
+      },
+      "ShipReticle": {
+        "classes": [
+          "SwgCuiShipReticle"
+        ],
+        "children": {
+          "SpeedGauge": {
+            "classes": [
+              "CuiArcGuage"
+            ]
+          },
+          "WeaponGauge": {
+            "classes": [
+              "CuiArcGuage"
+            ]
+          },
+          "BoosterGauge": {
+            "classes": [
+              "CuiArcGuage"
+            ]
+          }
+        }
+      },
+      "FlyOut": {
+        "classes": [
+          "SwgCuiSpaceFlyOutPage"
+        ]
+      },
+      "GroupStatus": {
+        "classes": [
+          "SwgCuiSpaceGroup"
+        ]
+      },
+      "MissileCount": {
+        "classes": [
+          "SwgCuiSpaceMissileCount"
+        ]
+      },
+      "TargetsPage": {
+        "classes": [
+          "SwgCuiTargets"
+        ],
+        "children": {
+          "pagestatus": {
+            "classes": [
+              "SwgCuiMfdStatus",
+              "SwgCuiStatusSpace"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

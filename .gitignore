@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+
+# game files and local work: do not commit these
+/ui/
+/texture/
+/string/
+/work/
+/out/
+*.tre
+*.dds
+*.stf
+*.scenario.json
+!skills/swg-ui-inc/references/default.scenario.json

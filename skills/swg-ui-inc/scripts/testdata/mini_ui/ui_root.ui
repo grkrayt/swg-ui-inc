@@ -1,0 +1,11 @@
+<Page
+	Name='root'
+	PackSize='1,1'
+	palette='/styles.palette.alpha_blue'
+	ScrollExtent='1024,768'
+	Size='1024,768'
+>
+	<include>ui_effectors.inc</include>
+	<include>ui_hud_space.inc</include>
+	<include>ui_styles.inc</include>
+</Page>

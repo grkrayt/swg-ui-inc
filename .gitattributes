@@ -1,0 +1,4 @@
+# SWG UI files mix line endings. Git must never convert anything in the skill.
+skills/** -text
+*.png binary
+*.gif binary

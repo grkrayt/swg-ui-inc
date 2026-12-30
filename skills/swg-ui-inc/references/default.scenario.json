@@ -1,0 +1,83 @@
+{
+ "_notes": "Generic starting point, not any player's setup. For a real setup: screen = their resolution; scale and screen_center from scripts/calibrate.py on one of their space screenshots; palette from the player or scripts/palette.py match; 'place' for windows they moved (screen px); 'set' for client-side colours (e.g. the reticle colour option). Copy this file and edit the copy.",
+ "screen": [
+  1920,
+  1080
+ ],
+ "scale": 1.0,
+ "ship": {
+  "speed": 0.6,
+  "speed_max": 100,
+  "throttle": 0.8,
+  "capacitor": 0.75,
+  "capacitor_max": 2000,
+  "booster": 0.6,
+  "booster_max": 1000,
+  "shield_front": 1.0,
+  "shield_back": 0.6,
+  "armor_front": 1.0,
+  "armor_back": 0.4
+ },
+ "radar": 0,
+ "radar_range": 4096,
+ "position": [
+  0,
+  0,
+  0
+ ],
+ "contacts": [
+  {
+   "type": "enemy",
+   "pos": [
+    300,
+    200,
+    900
+   ]
+  },
+  {
+   "type": "enemy",
+   "pos": [
+    -500,
+    -100,
+    -300
+   ],
+   "firing": true
+  },
+  {
+   "type": "neutral",
+   "pos": [
+    100,
+    -600,
+    200
+   ]
+  },
+  {
+   "type": "group",
+   "pos": [
+    -80,
+    30,
+    400
+   ]
+  },
+  {
+   "type": "enemy",
+   "pos": [
+    50,
+    40,
+    1200
+   ],
+   "capital": true
+  },
+  {
+   "type": "asteroid",
+   "pos": [
+    900,
+    -300,
+    500
+   ]
+  }
+ ],
+ "reticle": 0,
+ "palette": "Alpha_Blue",
+ "text_shadow": "auto"
+}

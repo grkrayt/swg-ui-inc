@@ -1,0 +1,44 @@
+<Namespace
+	Name='Styles'
+>
+	<Namespace
+		Name='palette'
+	>
+		<Palette
+			back1='#101820'
+			contrast1='#60E070'
+			Name='Alpha_Blue'
+			SpaceEnabled='true'
+			text1='#90D0F0'
+		/>
+	</Namespace>
+	<Namespace
+		Name='space'
+	>
+		<Namespace
+			Name='palette'
+		>
+			<Palette
+				back1='#101820'
+				contrast1='#60E070'
+				Name='Alpha_Blue'
+				SpaceEnabled='true'
+				text1='#90D0F0'
+			/>
+			<Palette
+				back1='#101820'
+				contrast1='#F0F0A0'
+				Name='Test_Amber'
+				SpaceEnabled='true'
+				text1='#F0B040'
+			/>
+			<Palette
+				back1='#101820'
+				contrast1='#A0F0F0'
+				Name='Test_Rose'
+				SpaceEnabled='true'
+				text1='#F080A0'
+			/>
+		</Namespace>
+	</Namespace>
+</Namespace>

@@ -1,0 +1,17 @@
+<Namespace
+	Name='Effectors'
+>
+	<ColorEffector
+		BackgroundTint='true'
+		Cycling='true'
+		Name='cycle'
+		Speed='1.00'
+		TargetColor='#2090FF'
+		TargetColor2='#20FF60'
+	/>
+	<OpacityEffector
+		Name='fadein'
+		Speed='2.00'
+		TargetOpacity='1.00'
+	/>
+</Namespace>
